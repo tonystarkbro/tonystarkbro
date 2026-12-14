@@ -1,3 +1,11 @@
+## Featured project / নির্বাচিত প্রজেক্ট
+
+**STARK BRO PC OPTIMIZER** helps you read a local PC report, review duplicate files, and open Windows cleanup. Start with **Scan** to see the report.
+
+**বাংলা:** এই টুলে পিসির রিপোর্ট দেখা, একই কনটেন্টের ফাইল খোঁজা এবং Windows-এর ক্লিনআপ তালিকা খোলা যায়। শুরুতে **Scan** চালান।
+
+[Download Windows 11 Preview 5](https://github.com/tonystarkbro/stark-bro-pc-optimizer/releases/tag/v5.0.0-preview.5) · [Usage guide / ব্যবহারবিধি](https://github.com/tonystarkbro/stark-bro-pc-optimizer#readme)
+
 
 # 👋 Welcome to TONY STARK BRO
 
